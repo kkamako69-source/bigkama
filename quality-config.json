@@ -1,0 +1,9 @@
+{
+  "mode": "archive",
+  "required_files": [
+    "README.md",
+    "index.html",
+    "auth.js",
+    "js/auth.js"
+  ]
+}
