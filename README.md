@@ -35,3 +35,7 @@ GitHub Actions exécute les contrôles sur les commits et pull requests. CodeQL 
 - [Politique de sécurité](SECURITY.md)
 
 > Statut : archive de conception et de comparaison, pas un service d’authentification ou une plateforme de concours en production.
+
+## Programme de revue qualité
+
+Le dépôt possède maintenant un contrôle statique commun, exécuté à chaque pull request, sur les commits de `main` et chaque semaine. Lance `python tools/review_errors.py --json quality-report.json` pour produire un rapport. Voir [QUALITY_REVIEW.md](QUALITY_REVIEW.md) pour les contrôles et leurs limites.
