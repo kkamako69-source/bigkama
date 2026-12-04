@@ -12,9 +12,9 @@ Ce dépôt conserve une ancienne maquette de **Punchi Battle**. Le prototype pri
 
 ## Sécurité des comptes
 
-**L’inscription et la connexion sont désactivées dans cette archive.** Une ancienne version stockait localement des mots de passe sous forme de hachage faible, ce qui n’est pas adapté à une authentification réelle. Le nouveau module `auth.js` refuse maintenant toute création de compte et toute connexion locale. Les anciennes données enregistrées dans un navigateur ne sont pas automatiquement supprimées.
+**L’inscription et la connexion sont désactivées dans cette archive.** Une ancienne version stockait localement des mots de passe sous forme de hachage faible. Les modules de démonstration `auth.js` et `js/auth.js` sont neutralisés ; l’ancien routeur serveur `js/auth.js` répond désormais HTTP 410 à toutes les routes. Les anciennes données enregistrées dans un navigateur ne sont pas automatiquement supprimées.
 
-Ne saisis aucun vrai mot de passe, adresse e-mail ou donnée personnelle dans cette archive. La version principale `punchi-battle` dispose maintenant d’un backend Supabase Auth préparé et d’un schéma PostgreSQL avec RLS ; son interface publique reste toutefois en mode démonstration tant que les tests d’intégration ne sont pas terminés.
+Ne saisis aucun vrai mot de passe, adresse e-mail ou donnée personnelle dans cette archive. N’expose pas non plus l’ancien routeur serveur depuis un hébergement. La version principale `punchi-battle` dispose maintenant d’un backend Supabase Auth préparé et d’un schéma PostgreSQL avec RLS ; son interface publique reste toutefois en mode démonstration tant que les tests d’intégration ne sont pas terminés.
 
 ## Démarrage et contrôles
 
