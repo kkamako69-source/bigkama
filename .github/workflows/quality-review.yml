@@ -28,7 +28,7 @@ jobs:
         run: python tools/review_errors.py --json quality-report.json
       - name: Save review report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: quality-review-report
           path: quality-report.json
