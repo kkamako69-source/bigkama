@@ -39,3 +39,8 @@ GitHub Actions exécute les contrôles sur les commits et pull requests. CodeQL 
 ## Programme de revue qualité
 
 Le dépôt possède maintenant un contrôle statique commun, exécuté à chaque pull request, sur les commits de `main` et chaque semaine. Lance `python tools/review_errors.py --json quality-report.json` pour produire un rapport. Voir [QUALITY_REVIEW.md](QUALITY_REVIEW.md) pour les contrôles et leurs limites.
+
+
+## Présentation de l'archive
+
+La page d'accueil de ce dépôt présente désormais clairement son rôle historique et renvoie vers le produit actif : [Punchi Battle — dépôt principal](https://github.com/kkamako69-source/punchi-battle). L'ancienne page d'entrée est conservée dans `legacy-index.html` pour comparaison. Ne pas utiliser les votes et interactions de cette ancienne maquette comme des données réelles.
